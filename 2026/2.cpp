@@ -26,8 +26,8 @@ std::string RearrangeProgram(const std::string& initialProgram){
                 char current = rearrangedProgram[i];
                 rearrangedProgram[i] = rearrangedProgram[pos];
                 rearrangedProgram[pos] = current;
-                // Finally, updated the previous waypoint index (following the default pattern, != furthestWpIndex)
-                //TODO: change pattern to a string to gain access to find()?
+                // Finally, update the previous waypoint index (following the default pattern, != furthestWpIndex)
+                //TODO: change pattern to a string to gain access to find()? (I may do it later, but I cant be bothered rn. + idk if it would be faster, I'd need to benchmark both solutions)
                 for(int k = 0; k<6; k++) if(pattern[k]==furthestWp) previousIndex = k;
                 break;
             }

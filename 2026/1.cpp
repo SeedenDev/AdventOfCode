@@ -6,7 +6,7 @@ int main() {
 
     std::unordered_map<unsigned int, unsigned int> idCount;
     bool success = ReadFile("1.txt", [&](const std::string& line){
-        int id = atoi(line.c_str());
+        int id = atoi(line.c_str()); // can be "stoi" for the C++ way with std::string
         if(auto result = idCount.find(id); result != idCount.end()) idCount[id]++;
         else idCount[id] = 1;
     });
